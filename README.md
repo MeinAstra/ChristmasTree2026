@@ -2,6 +2,8 @@
 Celestial Noël — A Symphony of Light. An interactive Christmas tree woven from golden light and music. Sing along, explore its symphony, decorate its branches, and leave a Christmas wish. A little childhood Christmas dream brought to life through code.
 
 <img width="507" height="665" alt="Screenshot 2026-12-19 at 15 57 18" src="https://github.com/user-attachments/assets/7724ce9d-694f-4124-ae49-2e8b3962149b" />
+<img width="436" height="671" alt="image" src="https://github.com/user-attachments/assets/00eb5c9c-971e-44e4-b8c0-984979eb0957" />
+
 
 # CELESTIAL NOËL
 ### A Symphony of Light
@@ -49,6 +51,8 @@ For my own Christmas tree, I wanted to experiment with light, music, reflections
 - **Explore materials:** Choose between three different ground materials and observe how they transform the reflections and atmosphere.
 - **Decorate:** Add Christmas ornaments to make the tree your own.
 - **Make a wish:** Leave a little Christmas wish on the tree.
+  
+<img width="1278" height="678" alt="image" src="https://github.com/user-attachments/assets/a3b36014-dd2c-456a-bee4-490db574fbba" />
 
 You can actively explore its musical and visual possibilities, or simply leave it glowing on your screen while enjoying a quiet winter evening.
 
